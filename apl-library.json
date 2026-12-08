@@ -1,0 +1,20 @@
+{
+  "name": "dagster_prometheus",
+  "package": "dagster-prometheus",
+  "version": "1.0.0",
+  "title": "مكتبة dagster_prometheus — مكتبة dagster_prometheus للغة APL للغة APL",
+  "description": "مكتبة dagster_prometheus للغة APL. كلمات عربية للغة APL تلف حزمة dagster_prometheus.",
+  "entry": "dagster_prometheus_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dagster-prometheus"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dagster_prometheus"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dagster_prometheus"
+}
